@@ -116,7 +116,7 @@ ultralytics==8.4.13
 ultralytics-thop==2.0.18
 urllib3==2.5.0
 userpath==1.9.2
-uv==0.9.11
+uv==0.13.4
 virtualenv==20.35.4
 wcwidth==0.2.14
 zstandard==0.25.0
