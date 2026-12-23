@@ -1,7 +1,7 @@
 albucore==0.0.24
 albumentations==2.0.8
 annotated-types==0.7.0
-anyio==4.11.0
+anyio==4.14.2
 asttokens==3.0.1
 certifi==2025.11.12
 charset-normalizer==3.4.4
