@@ -114,7 +114,7 @@ typing-inspection==0.4.2
 typing_extensions==4.15.0
 ultralytics==8.4.13
 ultralytics-thop==2.0.18
-urllib3==2.5.0
+urllib3==2.8.0
 userpath==1.9.2
 uv==0.9.11
 virtualenv==20.35.4
